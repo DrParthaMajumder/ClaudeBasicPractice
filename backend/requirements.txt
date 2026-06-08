@@ -1,0 +1,7 @@
+fastapi
+uvicorn[standard]
+python-dotenv
+langgraph>=0.2.0
+langchain-core>=1.0.0
+langchain-groq>=0.3.0
+langgraph-cli[inmem]

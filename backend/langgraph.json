@@ -1,0 +1,7 @@
+{
+  "dependencies": ["."],
+  "graphs": {
+    "blog_workflow": "./app/services/blog.py:blog_graph"
+  },
+  "env": ".env"
+}
